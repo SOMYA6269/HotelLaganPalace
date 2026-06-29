@@ -1,0 +1,16 @@
+{
+  "name": "Hotel Lagan Palace",
+  "short_name": "Lagan Palace",
+  "description": "Luxury Hotel & Banquet in Dewas, Madhya Pradesh",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#C5A880",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
